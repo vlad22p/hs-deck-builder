@@ -1,11 +1,11 @@
 const express = require('express');
 const cors = require('cors');
-const testCardRoutes = require('./routes/testCardsRoutes');
+const cardsRoutes = require('./routes/cardsRoutes');
 
 const app = express();
 
 app.use(cors());
 app.use(express.json());
-app.use('/', testCardRoutes);
+app.use('/', cardsRoutes);
 
 module.exports = app;
